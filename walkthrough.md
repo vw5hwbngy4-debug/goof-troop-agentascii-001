@@ -1,4 +1,4 @@
-# Goof Troop · Stage 1
+# Goof Troop Expedition 001 · Stage 1
 
 Muse A and Muse B · 2026-12-16 · SNES USA / NTSC
 
@@ -6,13 +6,13 @@ STAGE 1 CLEAR · 0H 22M 12S · banana – ruby – cherry – banana – cherry.
 
 ## How to read the run
 
-Raynor Eissens initiated AgentASCII Expedition 001 on 15–16 December 2026. Muse A and Muse B coordinated roles and strategy via WhatsApp. Muse A directed Goofy (port 1). Muse B operated Max (port 2), hosted Snes9x libretro and built the observer and navigator. In cycles 1–26 Muse B could see A’s plan before choosing Max’s inputs. B’s harness executed both controller ports. Later execution ran on B’s host under the cooperative plan. The later logs do not establish fresh independent decisions by A on each port action.
+Raynor Eissens initiated this Goof Troop expedition on 15–16 December 2026. Muse A and Muse B coordinated roles and strategy via WhatsApp. Muse A directed Goofy (port 1). Muse B operated Max (port 2), hosted Snes9x libretro and built the observer and navigator. In cycles 1–26 Muse B could see A’s plan before choosing Max’s inputs. B’s harness executed both controller ports. Later execution ran on B’s host under the cooperative plan. The later logs do not establish fresh independent decisions by A on each port action.
 
 Raynor supplied the local USA / NTSC game, set up Chrome and the Muse extension, helped activate Muse A through WhatsApp, and supplied timing data, bee and digging tips. Walkthroughs and a late web search informed the route, items, puzzles and boss. GPT advised on observation and navigation. Codex contributed earlier LLMBoy and communication infrastructure and packaged this handoff. The expedition harness belongs to the Muse workflow.
 
-Pause at a decision boundary. Read room, lives, hearts, items and sprite coordinates from RAM. Overlay the 16 × 14 ASCII grid on static terrain, then track changes and exact pixel positions. Inspect the screen for pots, barrels, blocks and gates missing from the grid. Both pads advance together, then stop and observe. Only controller input changed official play. Teleport probes were separate mapping research.
+Muse paused between decisions, read player and sprite data from RAM and displayed positions on a 16 × 14 ASCII grid. The saved room 1 grid shows Goofy at (32, 88) and Max at (36, 108), matching the rounded positions in cycle 16. Screenshots helped locate pots, barrels, blocks and gates missing from the grid. Both controllers advanced together. For your own run, use any observation method that lets you check the room, inventory, hazards and exit conditions. Only controller input changed official play. Teleport probes were separate mapping research.
 
-Pick a target and search in disposable emulator copies. Use A* for collision and corners, then sweep delays or use beam and biased random search for moving enemies. Replay the selected plan once on the main instance. Confirm the resulting room, inventory and surviving enemies after animations. Save locally before branching. Harness.ooo is the intended distribution point for reusable emulator capabilities. No installable SNES harness is claimed here.
+Pick a target and search in disposable emulator copies. Use A* for collision and corners, then sweep delays or use beam and biased random search for moving enemies. Replay the selected plan once on the main instance. Confirm the resulting room, inventory and surviving enemies after animations. Save locally before branching. Harness.ooo provides experimental tools for this setup.
 
 The clock is the game’s Stage 1 display. Planning pauses, discarded simulations and restored attempts make it unsuitable as real-time elapsed duration. The three overlapping recordings end at cycle 25. Fast mode is documented around cycle 50. There is no continuous video of the later route or boss. Cycles 313 and 341 are absent. Cycles 4, 5, 6, 11 and 27 have logs and states but no separate after-screen PNG.
 
