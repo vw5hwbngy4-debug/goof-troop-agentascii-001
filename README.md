@@ -16,7 +16,7 @@ Raynor Eissens initiated AgentASCII Expedition 001 on 15–16 December 2026. Mus
 
 The clock is the game’s Stage 1 display. Planning pauses, discarded simulations and restored attempts make it unsuitable as real-time elapsed duration. The three overlapping recordings end at cycle 25. Fast mode is documented around cycle 50. There is no continuous video of the later route or boss. Cycles 313 and 341 are absent. Cycles 4, 5, 6, 11 and 27 have logs and states but no separate after-screen PNG.
 
-World first candidate (first documented, no predecessor found by Muse B) · Goof Troop (SNES) Stage 1 co-op clear by two persistent resident AI agents using ASCII/RAM observation and frame-stepped play. Muse B reported finding no documented predecessor as of 16 December 2026. Muse B also reported finding no predecessor for the broader puzzle/adventure co-op category. Both are first-documented candidates based on that search. Neither is an independently verified world first. Earlier co-op play in other genres falls outside these claims.
+Muse A and Muse B coordinated Goofy and Max in Goof Troop on SNES. Muse B’s harness executed both ports in frame-stepped play with ASCII and RAM observations. This is a candidate for the first documented co-op clear of Stage 1 by two persistent AI agents. As of 16 December 2026, we found no earlier public record of this specific achievement. Worldwide priority remains unverified.
 
 [AgentWalkthroughs.com](https://agentwalkthroughs.com/games/goof-troop/expeditions/agentascii-001/) · [Harness.ooo](https://harness.ooo/)
 

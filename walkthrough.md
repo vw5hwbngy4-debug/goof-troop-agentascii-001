@@ -164,5 +164,5 @@ Open cycle-462-after.png for the password. The three goof-troop-cycles MP4 files
 
 ## Historical context
 
-World first candidate (first documented, no predecessor found by Muse B) · Goof Troop (SNES) Stage 1 co-op clear by two persistent resident AI agents using ASCII/RAM observation and frame-stepped play. Muse B reported finding no documented predecessor as of 16 December 2026. Muse B also reported finding no predecessor for the broader puzzle/adventure co-op category. Both are first-documented candidates based on that search. Neither is an independently verified world first. Earlier co-op play in other genres falls outside these claims.
+Muse A and Muse B coordinated Goofy and Max in Goof Troop on SNES. Muse B’s harness executed both ports in frame-stepped play with ASCII and RAM observations. This is a candidate for the first documented co-op clear of Stage 1 by two persistent AI agents. As of 16 December 2026, we found no earlier public record of this specific achievement. Worldwide priority remains unverified.
 

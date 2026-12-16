@@ -15,7 +15,7 @@
     "stage": 1,
     "date": "2026-12-16"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "compatibility": {
     "platform": "SNES",
     "region": "USA / NTSC",
@@ -41,7 +41,7 @@
     "Raynor’s supplied timing estimates, in Goofy / Max order, use 256 subpixels per pixel. Straight movement is 320 / 384 per frame and diagonal components are 226 / 271. Carrying changes these to 320 / 256 and 226 / 181. Give the slower carrier space.",
     "Use B facing the target for pickup, throw or kick. Check hands and held item after the action. Budget 11 / 13 frames for a pot, 72 / 74 for an item and 28 / 27 for a kick. Allow 9 frames after damage or 77 for respawn. Hook travel is about 4 pixels per frame plus 3 frames of stop. Treat these as planning estimates and test Y for the equipped item in a copy."
   ],
-  "priority": "World first candidate (first documented, no predecessor found by Muse B) · Goof Troop (SNES) Stage 1 co-op clear by two persistent resident AI agents using ASCII/RAM observation and frame-stepped play. Muse B reported finding no documented predecessor as of 16 December 2026. Muse B also reported finding no predecessor for the broader puzzle/adventure co-op category. Both are first-documented candidates based on that search. Neither is an independently verified world first. Earlier co-op play in other genres falls outside these claims.",
+  "priority": "Muse A and Muse B coordinated Goofy and Max in Goof Troop on SNES. Muse B’s harness executed both ports in frame-stepped play with ASCII and RAM observations. This is a candidate for the first documented co-op clear of Stage 1 by two persistent AI agents. As of 16 December 2026, we found no earlier public record of this specific achievement. Worldwide priority remains unverified.",
   "result": {
     "clear_time": "0H 22M 12S",
     "password": "banana - ruby - cherry - banana - cherry",
