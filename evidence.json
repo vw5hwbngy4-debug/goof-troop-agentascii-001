@@ -1,0 +1,289 @@
+{
+  "archive": "agentascii-expedition-001-stage1-clear.zip",
+  "sha256": "e920004b638fff39a3e2e98558fe0cfad2d53eb37d3e6ed082947e7e19e996c0",
+  "source": "source-manifest.json",
+  "extra": {
+    "README-ZIP.txt": "eb761a4402daa872b4f8922ba9b310214a1ce08f1169ab6fc99a78a981f603b7",
+    "evidence-expedition-001/MANIFEST.json": "b6dec4357dfd210f8bceb57635517a429df1583ce916a9e671e8c64d4f5a161d",
+    "mgba_harness.c": "310c8ade60e699d8e5c2cb2b374ef78a69be56f8071f47494983cbd04d6b03c4",
+    "pingpong.py": "8a6d0ee33e45d0cb06f0557c01444e5ddf2623b6f27cf9fcb3f7c8f6eeb79a01",
+    "recordings/goof-troop-cycles-001-003.mp4": "aeb8d9f2672be233f4c16b8cf0983592652192f6bf3bcb5e1879a6aec7d0efb8",
+    "recordings/goof-troop-cycles-001-004.mp4": "b4a9c23925fb4e6437ca571853d190921beb0cbbc27a5e892bd3a877e8c07da9"
+  },
+  "originals": {
+    "cycle-028-after.png": "cycle-028-after.png",
+    "cycle-118-after.png": "cycle-118-after.png",
+    "cycle-122-after.png": "cycle-122-after.png",
+    "cycle-123-after.png": "cycle-123-after.png",
+    "cycle-125-after.png": "cycle-125-after.png",
+    "cycle-155-after.png": "cycle-155-after.png",
+    "cycle-181-after.png": "cycle-181-after.png",
+    "cycle-205-after.png": "cycle-205-after.png",
+    "cycle-213-after.png": "cycle-213-after.png",
+    "cycle-217-after.png": "cycle-217-after.png",
+    "cycle-300-after.png": "cycle-300-after.png",
+    "cycle-352-after.png": "cycle-352-after.png",
+    "cycle-362-after.png": "cycle-362-after.png",
+    "cycle-422-after.png": "cycle-422-after.png",
+    "cycle-424-after.png": "cycle-424-after.png",
+    "cycle-425-after.png": "cycle-425-after.png",
+    "cycle-426-after.png": "cycle-426-after.png",
+    "cycle-429-after.png": "cycle-429-after.png",
+    "cycle-431-after.png": "cycle-431-after.png",
+    "cycle-443-after.png": "cycle-443-after.png",
+    "cycle-449-after.png": "cycle-449-after.png",
+    "cycle-451-after.png": "cycle-451-after.png",
+    "cycle-452-after.png": "cycle-452-after.png",
+    "cycle-453-after.png": "cycle-453-after.png",
+    "cycle-454-after.png": "cycle-454-after.png",
+    "cycle-458-after.png": "cycle-458-after.png",
+    "cycle-461-after.png": "cycle-461-after.png",
+    "cycle-462-after.png": "cycle-462-after.png",
+    "goof-troop-cycles-001-003.mp4": "recordings/goof-troop-cycles-001-003.mp4",
+    "goof-troop-cycles-001-004.mp4": "recordings/goof-troop-cycles-001-004.mp4",
+    "goof-troop-cycles-001-025.mp4": "recordings/goof-troop-cycles-001-025.mp4",
+    "room-001.txt": "recordings/rooms/room-001.txt",
+    "random-boss-hit.json": "random-boss-hit.json",
+    "random-boss-hit6.json": "random-boss-hit6.json",
+    "random-boss-hit7.json": "random-boss-hit7.json"
+  },
+  "missingCycles": [
+    313,
+    341
+  ],
+  "missingScreenshots": [
+    4,
+    5,
+    6,
+    11,
+    27
+  ],
+  "openingVideos": [
+    "goof-troop-cycles-001-025.mp4",
+    "goof-troop-cycles-001-004.mp4",
+    "goof-troop-cycles-001-003.mp4"
+  ],
+  "continuousVideoThrough": 25,
+  "rejectedProgress": [
+    427,
+    428,
+    432,
+    439,
+    450
+  ],
+  "restores": {
+    "49": 44,
+    "72": 57,
+    "133": 125,
+    "422": 362
+  },
+  "records": {
+    "hook": {
+      "cycles": [
+        1,
+        2,
+        11,
+        16,
+        26,
+        27,
+        28
+      ],
+      "screenshots": [
+        "cycle-028-after.png"
+      ]
+    },
+    "bridge": {
+      "cycles": [
+        36,
+        37,
+        38,
+        39,
+        44,
+        48,
+        49,
+        72,
+        111,
+        118,
+        120,
+        122,
+        123,
+        125
+      ],
+      "screenshots": [
+        "cycle-118-after.png",
+        "cycle-122-after.png",
+        "cycle-123-after.png"
+      ]
+    },
+    "docks": {
+      "cycles": [
+        125,
+        133,
+        145,
+        146,
+        148,
+        152,
+        154,
+        155,
+        159
+      ],
+      "screenshots": [
+        "cycle-125-after.png",
+        "cycle-155-after.png"
+      ]
+    },
+    "stars-one": {
+      "cycles": [
+        180,
+        181,
+        182,
+        183,
+        185,
+        189,
+        191,
+        192,
+        193,
+        194,
+        200,
+        205,
+        211,
+        212,
+        213,
+        215,
+        217
+      ],
+      "screenshots": [
+        "cycle-181-after.png",
+        "cycle-205-after.png",
+        "cycle-213-after.png"
+      ]
+    },
+    "return": {
+      "cycles": [
+        238,
+        250,
+        251,
+        264,
+        285,
+        296,
+        300,
+        301,
+        304,
+        307,
+        322,
+        324,
+        327,
+        350,
+        351,
+        352
+      ],
+      "screenshots": [
+        "cycle-217-after.png",
+        "cycle-300-after.png",
+        "cycle-352-after.png"
+      ]
+    },
+    "east": {
+      "cycles": [
+        352,
+        360,
+        362,
+        418,
+        419,
+        422,
+        423,
+        424,
+        425,
+        426
+      ],
+      "screenshots": [
+        "cycle-362-after.png",
+        "cycle-422-after.png",
+        "cycle-424-after.png",
+        "cycle-425-after.png"
+      ]
+    },
+    "stars-two": {
+      "cycles": [
+        426,
+        427,
+        428,
+        429,
+        430,
+        431
+      ],
+      "screenshots": [
+        "cycle-426-after.png",
+        "cycle-429-after.png",
+        "cycle-431-after.png"
+      ]
+    },
+    "recapture": {
+      "cycles": [
+        431,
+        432,
+        433,
+        437,
+        438,
+        439,
+        440,
+        441,
+        442,
+        443,
+        444
+      ],
+      "screenshots": [
+        "cycle-431-after.png",
+        "cycle-443-after.png"
+      ]
+    },
+    "bell": {
+      "cycles": [
+        444,
+        445,
+        446,
+        447,
+        448,
+        449,
+        450,
+        451,
+        452,
+        453
+      ],
+      "screenshots": [
+        "cycle-449-after.png",
+        "cycle-451-after.png",
+        "cycle-452-after.png"
+      ]
+    },
+    "jesters": {
+      "cycles": [
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459,
+        460,
+        461
+      ],
+      "screenshots": [
+        "cycle-453-after.png",
+        "cycle-454-after.png",
+        "cycle-458-after.png",
+        "cycle-461-after.png"
+      ]
+    },
+    "password": {
+      "cycles": [
+        461,
+        462
+      ],
+      "screenshots": [
+        "cycle-461-after.png",
+        "cycle-462-after.png"
+      ]
+    }
+  }
+}
